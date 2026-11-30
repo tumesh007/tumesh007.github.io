@@ -2,6 +2,10 @@
   "use strict";
 
   const HOME_URL = "https://tumesh007.github.io/";
+  const SIDEBAR_HOME_LINK_PATHS = new Set([
+    "/piggy-bank-customizer",
+    "/safety-razor-holder-customizer",
+  ]);
 
   function addHomeLink() {
     if (!document.body || document.querySelector("[data-tumesh-home-link]")) return;
@@ -16,6 +20,11 @@
 
     const footer = document.createElement("footer");
     footer.className = "tumesh-home-footer";
+    const path = window.location.pathname.replace(/\/+$/, "") || "/";
+    const sidebar = SIDEBAR_HOME_LINK_PATHS.has(path)
+      ? document.getElementById("sidebar")
+      : null;
+    if (sidebar) footer.classList.add("tumesh-home-footer--sidebar");
 
     const link = document.createElement("a");
     link.className = "tumesh-home-link";
@@ -25,7 +34,7 @@
     link.setAttribute("aria-label", "Visit Tumesh's home page");
 
     footer.append(link);
-    document.body.append(footer);
+    (sidebar || document.body).append(footer);
   }
 
   if (document.readyState === "loading") {
