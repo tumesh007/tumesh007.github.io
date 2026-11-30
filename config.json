@@ -53,11 +53,18 @@
     },
     "phone-wall-clock-enclosure-generator": {
       "title": "Phone Wall Clock Enclosure Generator",
-      "description": "Parametric OpenSCAD enclosure generator that upcycles old Android smartphones into wall-mounted digital clocks with hidden wire routing and snap-fit bezel clips.",
+      "description": "Generate a 3D-printable wall clock enclosure for your phone.",
       "category": "3d-printing",
       "categoryLabel": "3D Printing & Web App",
       "tags": ["OpenSCAD", "3D Printing", "Parametric", "Web App"],
-      "homepage": "https://tumesh007.github.io/phone-wall-clock-enclosure-generator/"
+      "homepage": "https://tumesh007.github.io/phone-wall-clock-enclosure-generator/clock.html",
+      "downloads": [
+        {
+          "label": "Download APK",
+          "url": "https://tumesh007.github.io/phone-wall-clock-enclosure-generator/SmartClock-v1.0.0.apk",
+          "type": "apk"
+        }
+      ]
     },
     "BankersToolkit": {
       "title": "Banker's Toolkit Android & Linux Suite",
