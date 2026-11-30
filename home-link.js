@@ -25,6 +25,16 @@
       ? document.getElementById("sidebar")
       : null;
     if (sidebar) footer.classList.add("tumesh-home-footer--sidebar");
+    footer.style.position = sidebar ? "static" : "fixed";
+    if (!sidebar) {
+      Object.assign(footer.style, {
+        right: "0",
+        bottom: "0",
+        left: "0",
+        zIndex: "9999",
+        pointerEvents: "none",
+      });
+    }
 
     const link = document.createElement("a");
     link.className = "tumesh-home-link";
