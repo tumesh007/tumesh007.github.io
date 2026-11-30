@@ -11,6 +11,16 @@
   pointer-events: none;
 }
 
+.tumesh-home-footer--sidebar {
+  position: static;
+  right: auto;
+  bottom: auto;
+  left: auto;
+  justify-content: flex-start;
+  padding: 0.5rem 1rem calc(0.5rem + env(safe-area-inset-bottom));
+  z-index: auto;
+}
+
 .tumesh-home-link {
   display: inline-flex;
   align-items: center;
