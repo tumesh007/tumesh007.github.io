@@ -17,7 +17,8 @@
   "hiddenRepos": [
     "tumesh007.github.io",
     "tumesh007",
-    "Bankers-Toolkit"
+    "Bankers-Toolkit",
+    "IdCardPrinterAndroid"
   ],
   "featured": [
     "ckyc-image-merger",
@@ -144,32 +145,23 @@
         }
       ]
     },
-    "IdCardPrinterAndroid": {
-      "title": "ID Card Printer Android Companion",
-      "description": "Lightweight Android companion application for mobile camera capture, alignment cropping, and direct wireless card printing.",
-      "category": "android-tools",
-      "categoryLabel": "Android App",
-      "tags": ["Android", "Kotlin", "Printing", "Mobile"],
-      "downloads": [
-        {
-          "label": "Download APK (v1.0.3)",
-          "url": "https://github.com/tumesh007/IdCardPrinterAndroid/releases/download/v1.0.3/app-debug.apk",
-          "type": "apk"
-        }
-      ]
-    },
     "IdCardPrinter": {
-      "title": "ID Card Batch Photo & Alignment Tool",
-      "description": "Desktop utility for batch cropping, color balancing, and alignment grid printing of corporate ID cards. Standalone Linux binary available.",
+      "title": "ID Card Printer Desktop & Android",
+      "description": "Batch ID card photo and alignment tools for desktop and Android, with mobile capture, perspective correction, and wireless printing.",
       "category": "android-tools",
-      "categoryLabel": "Tools & Imaging",
-      "tags": ["Python", "Linux", "Automation", "Imaging"],
+      "categoryLabel": "Desktop & Android",
+      "tags": ["Python", "Linux", "Android", "Kotlin", "Printing", "Imaging"],
       "homepage": "https://tumesh007.github.io/IdCardPrinter/",
       "downloads": [
         {
           "label": "Download Linux App",
           "url": "https://github.com/tumesh007/IdCardPrinter/releases/download/v1.0.3/id-card-printer",
           "type": "linux"
+        },
+        {
+          "label": "Download Android APK",
+          "url": "https://github.com/tumesh007/IdCardPrinterAndroid/releases/latest/download/app-debug.apk",
+          "type": "apk"
         }
       ]
     },
