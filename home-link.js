@@ -14,25 +14,18 @@
       document.head.append(stylesheet);
     }
 
-    let footer = document.querySelector("footer");
-    if (!footer) {
-      footer = document.createElement("footer");
-      footer.className = "tumesh-home-footer";
-      document.body.append(footer);
-    }
-
-    const slot = document.createElement("div");
-    slot.className = "tumesh-home-link-slot";
-    slot.dataset.tumeshHomeLink = "";
+    const footer = document.createElement("footer");
+    footer.className = "tumesh-home-footer";
 
     const link = document.createElement("a");
     link.className = "tumesh-home-link";
+    link.dataset.tumeshHomeLink = "";
     link.href = HOME_URL;
     link.textContent = "Home";
     link.setAttribute("aria-label", "Visit Tumesh's home page");
 
-    slot.append(link);
-    footer.append(slot);
+    footer.append(link);
+    document.body.append(footer);
   }
 
   if (document.readyState === "loading") {

@@ -1,18 +1,14 @@
 .tumesh-home-footer {
-  box-sizing: border-box;
-  width: 100%;
-  margin-top: 1.5rem;
-  padding: 0.25rem 0;
-  color: #64748b;
-  text-align: center;
-}
-
-.tumesh-home-link-slot {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
   box-sizing: border-box;
   display: flex;
   justify-content: center;
-  width: 100%;
-  padding: 0.5rem 1rem;
+  padding: 0.5rem 1rem calc(0.5rem + env(safe-area-inset-bottom));
+  z-index: 9999;
+  pointer-events: none;
 }
 
 .tumesh-home-link {
@@ -21,10 +17,14 @@
   padding: 0.4rem 0.8rem;
   border: 1px solid currentColor;
   border-radius: 9999px;
-  color: inherit;
+  border-color: rgba(148, 163, 184, 0.65);
+  background: rgba(15, 23, 42, 0.94);
+  color: #f8fafc;
   font: 600 0.875rem/1.3 system-ui, sans-serif;
   text-decoration: none;
   opacity: 0.8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  pointer-events: auto;
   transition: opacity 150ms ease, transform 150ms ease;
 }
 
