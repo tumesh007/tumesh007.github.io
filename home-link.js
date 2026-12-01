@@ -28,6 +28,7 @@
     ["/Pdf-Redactor", { selector: ".header-actions", kind: "inline" }],
     ["/Longbook-Merger", { selector: ".header-actions", kind: "inline" }],
     ["/ckyc-image-merger", { selector: ".topbar-inner", kind: "inline" }],
+    ["/ckyc-dms-scanner", { selector: ".status-badges", kind: "inline" }],
   ]);
 
   function addHomeLink() {
