@@ -22,6 +22,7 @@
     "ckyc-image-merger"
   ],
   "featured": [
+    "pnb-scale4-practice-suite",
     "ckyc-dms-scanner",
     "phone-wall-clock-enclosure-generator",
     "BankersToolkit",
@@ -38,6 +39,36 @@
     { "id": "android-tools", "label": "Android & Tools", "icon": "tool" }
   ],
   "repoOverrides": {
+    "pnb-scale4-practice-suite": {
+      "title": "PNB Scale III -> IV Practice Suite",
+      "description": "Offline CBT Exam Terminal (100-Q Final Gap-Filler Mock with Paper 1 & Case Studies) paired with a 4,857-Question Instant-Review Q&A Studio and Interactive Formula Mind Maps. Available as live Web App, Android APK, and Linux/Windows Desktop Suite.",
+      "category": "web-apps",
+      "categoryLabel": "Web App, Desktop & APK",
+      "tags": ["Android", "Python", "JavaScript", "Banking", "PWA"],
+      "homepage": "https://tumesh007.github.io/pnb-scale4-practice-suite/",
+      "downloads": [
+        {
+          "label": "Download APK (v1.0)",
+          "url": "https://github.com/tumesh007/pnb-scale4-practice-suite/releases/download/v1.0.0/PNB_Scale_IV_Practice_Suite.apk",
+          "type": "apk"
+        },
+        {
+          "label": "Desktop Portable ZIP",
+          "url": "https://github.com/tumesh007/pnb-scale4-practice-suite/releases/download/v1.0.0/PNB_Scale_IV_Practice_Suite_Portable.zip",
+          "type": "zip"
+        },
+        {
+          "label": "CBT Mock HTML",
+          "url": "https://github.com/tumesh007/pnb-scale4-practice-suite/releases/download/v1.0.0/05_Scale_III_to_IV_Final_Gap_CBT_Mock_2026.html",
+          "type": "web"
+        },
+        {
+          "label": "Q&A Studio HTML",
+          "url": "https://github.com/tumesh007/pnb-scale4-practice-suite/releases/download/v1.0.0/06_PNB_QA_Instant_Practice_Studio_2026.html",
+          "type": "web"
+        }
+      ]
+    },
     "ckyc-dms-scanner": {
       "title": "CKYC & DMS Scanner",
       "description": "100% offline banking scanner with CKYC merged JPG (< 500 KB) and DMS true multi-page 8-bit grayscale TIFF (LZW/Deflate/PackBits), inline crop, clarity boost, and Aadhaar masking. Available as Web PWA and Android APK.",
